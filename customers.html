@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOS Burger</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <section id="header">
+        <a href="#"><img src="img/logo.png" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="orders.html">Order Management</a></li>
+                <li><a class="active" href="customers.html">Customer Management</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="about.html">About</a></li>
+                <a href="#" id="close"><i class="fa fa-close"></i></a>
+
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section>
+        <!-- Header -->
+        <div class="customer-header">
+            <h1>Customer Management System</h1>
+        </div>
+    </section>
+
+    <section class="customer-container section-p1">
+        <!-- Add Customer Form -->
+        <div class="customer-form-section">
+            <h2 class="customer-form-title">Add New Customer</h2>
+            <form class="customer-form" id="customerForm">
+                <div class="customer-form-group">
+                    <label class="customer-form-label">Customer Name <span>*</span></label>
+                    <input type="text" class="customer-form-input" id="customerName" required>
+                </div>
+
+                <div class="customer-form-group">
+                    <label class="customer-form-label">Contact Number <span>*</span></label>
+                    <input type="tel" class="customer-form-input" id="customerContact" required>
+                </div>
+
+                <div class="customer-form-group">
+                    <label class="customer-form-label">Email <span>*</span></label>
+                    <input type="email" class="customer-form-input" id="customerEmail">
+                </div>
+
+                <div class="customer-form-group full-width">
+                    <label class="customer-form-label">Address <span>*</span></label>
+                    <textarea class="customer-form-textarea" id="customerAddress"></textarea>
+                </div>
+
+                <div class="customer-form-buttons">
+                    <button type="button" class="customer-btn-secondary" onclick="clearForm()">Clear</button>
+                    <button type="submit" class="customer-btn-primary">Add Customer</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Customer Table -->
+        <div class="customer-table-section">
+            <div class="customer-table-header">
+                <h2 class="customer-table-title">Customer List</h2>
+                <div class="customer-search-box">
+                    <input type="text" class="customer-search-input" id="searchInput" placeholder="Search customers...">
+                </div>
+            </div>
+
+            <div class="customer-table-container">
+                <table class="customer-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Contact</th>
+                            <th>Email</th>
+                            <th>Orders Count</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="customerTableBody">
+                        <!-- Customer rows will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="customer-modal section-p1" id="ordersModal">
+        <!-- View Orders Modal -->
+        <div class="customer-modal-content">
+            <div class="customer-modal-header">
+                <h2 class="customer-modal-title">Customer Orders</h2>
+                <button class="customer-close-btn" onclick="closeModal()">&times;</button>
+            </div>
+            <div id="modalCustomerInfo"
+                style="margin-bottom: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                <!-- Customer info will be displayed here -->
+            </div>
+            <div class="customer-orders-list" id="ordersListContainer">
+                <!-- Orders will be displayed here -->
+            </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>Contact</h4>
+            <p><strong>Address: </strong> 123 Main Street, Negombo, Western Province, Sri Lanka</p>
+            <p><strong>Phone: </strong> +94 77 123 4567 / +94 31 222 3456</p>
+            <p><strong>Hours: </strong> Mon-Sun: 10:00 AM - 10:00 PM</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fa-brands fa-pinterest"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Infomation</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h4>Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My order</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>Form App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="appstore">
+                <img src="img/pay/play.jpg" alt="playstore">
+            </div>
+            <p>Secured Payment Gateway</p>
+            <img src="img/pay/pay.png" alt="payment gateways">
+        </div>
+
+        <div class="copywright">
+            <p>Copyright &copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

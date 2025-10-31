@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOS Burger</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script src="https://kit.fontawesome.com/17454d60ed.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <section id="header">
+        <a href="#"><img src="img/logo.png" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="menu.html">Menu</a></li>
+                <li><a href="orders.html">Order Management</a></li>
+                <li><a href="customers.html">Customer Management</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a href="about.html">About</a></li>
+                <a href="#" id="close"><i class="fa fa-close"></i></a>
+
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section id="menu-header">
+        <h3>From classics to loaded specials – <br> your perfect burger is right here!</h3>
+    </section>
+
+    <section id="menu-container" class="section-p1">
+        <div class="container">
+                <!-- Category Dropdown -->
+                <div class="category-dropdown-container">
+                    <label class="dropdown-label"><i class="fa-solid fa-folder"></i> Filter by Category:</label>
+                    <select class="category-dropdown" id="categoryDropdown">
+                        <option value="all">All Items</option>
+                        <option value="burgers">Burgers</option>
+                        <option value="submarines">Submarines</option>
+                        <option value="fries">Fries</option>
+                        <option value="pasta">Pasta</option>
+                        <option value="chicken">Chicken</option>
+                        <option value="beverages">Beverages</option>
+                    </select>
+                </div>
+
+                <!-- Notification Panel -->
+                <div class="notification-panel" id="notificationPanel">
+                    <div class="notification-header">
+                        <div class="notification-title">⚠ Expired Items Alert</div>
+                        <button class="close-notification" onclick="closeNotification()">Close</button>
+                    </div>
+                    <div class="expired-items-list" id="expiredItemsList"></div>
+                </div>
+
+                <!-- Search and Actions -->
+                <div class="search-actions">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search by name or item code...">
+                    </div>
+                    <button class="add-item-btn" onclick="openAddModal()">+ Add New Item</button>
+                </div>
+
+                <!-- Menu Section -->
+                <div class="menu-section">
+                    <div class="items-grid" id="itemsGrid"></div>
+                </div>
+            </div>
+    </section>
+
+    <section id="itemModal" class="section-p1 modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalTitle">Add New Item</h2>
+                <button class="close-modal" onclick="closeModal()">&times;</button>
+            </div>
+            <form id="itemForm" onsubmit="saveItem(event)">
+                <div class="form-group">
+                    <label class="form-label">Item Code *</label>
+                    <input type="text" class="form-input" id="itemCode" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Item Name *</label>
+                    <input type="text" class="form-input" id="itemName" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Category *</label>
+                    <select class="form-select" id="itemCategory" required>
+                        <option value="">Select Category</option>
+                        <option value="burgers">Burgers</option>
+                        <option value="submarines">Submarines</option>
+                        <option value="fries">Fries</option>
+                        <option value="pasta">Pasta</option>
+                        <option value="chicken">Chicken</option>
+                        <option value="beverages">Beverages</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Price (LKR) *</label>
+                    <input type="number" class="form-input" id="itemPrice" step="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Discount (%)</label>
+                    <input type="number" class="form-input" id="itemDiscount" min="0" max="100" value="0">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Quantity *</label>
+                    <input type="number" class="form-input" id="itemQuantity" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Expiration Date *</label>
+                    <input type="date" class="form-input" id="itemExpiry" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="submit" class="btn-primary">Save Item</button>
+                    <button type="button" class="btn-secondary" onclick="closeModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>Contact</h4>
+            <p><strong>Address: </strong> 123 Main Street, Negombo, Western Province, Sri Lanka</p>
+            <p><strong>Phone: </strong> +94 77 123 4567 / +94 31 222 3456</p>
+            <p><strong>Hours: </strong> Mon-Sun: 10:00 AM - 10:00 PM</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fa-brands fa-pinterest"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Infomation</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h4>Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My order</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>Form App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="appstore">
+                <img src="img/pay/play.jpg" alt="playstore">
+            </div>
+            <p>Secured Payment Gateway</p>
+            <img src="img/pay/pay.png" alt="payment gateways">
+        </div>
+
+        <div class="copywright">
+            <p>Copyright &copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

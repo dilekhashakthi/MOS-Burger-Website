@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOS Burger</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <section id="header">
+        <a href="#"><img src="img/logo.png" alt="logo"></a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="orders.html">Order Management</a></li>
+                <li><a href="customers.html">Customer Management</a></li>
+                <li><a href="reports.html">Reports</a></li>
+                <li><a class="active" href="about.html">About</a></li>
+                <a href="#" id="close"><i class="fa fa-close"></i></a>
+
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <section class="about-header">
+        <!-- Header -->
+        <h1>About Us & Get in Touch</h1>
+    </section>
+
+    <section class="about-container section-p1">
+        <!-- About Section -->
+        <div class="about-section">
+            <h2 class="about-section-title">
+                <span class="about-section-icon">&#128214</span>
+                Our Story
+            </h2>
+
+            <p class="about-text">
+                Welcome to <strong>MOS Burgers</strong>, where passion for great food meets exceptional service.
+                Founded in 2015, we started as a small family-owned burger shop in Negombo with a simple mission:
+                to serve the most delicious, fresh, and quality burgers to our community.
+            </p>
+
+            <p class="about-text">
+                Over the years, we've grown from a humble beginning to become one of the most beloved burger
+                destinations in Western Province. Our secret? We use only the freshest ingredients, prepare
+                everything with love, and never compromise on quality. Every burger, submarine, and meal we serve
+                is crafted with care and dedication.
+            </p>
+
+            <div class="about-highlight">
+                <h3>What Makes Us Special</h3>
+                <p>
+                    At MOS Burgers, we believe that food is more than just sustenance – it's an experience.
+                    From our signature Classic Burger to our innovative MOS Special Submarine, each item on our
+                    menu tells a story of culinary excellence. We're proud to have served over 50,000 happy
+                    customers and counting!
+                </p>
+            </div>
+
+            <h2 class="about-section-title">
+                <span class="about-section-icon">&#127919</span>
+                Our Business Goals
+            </h2>
+
+            <div class="about-goals-list">
+                <div class="about-goal-card">
+                    <div class="about-goal-icon">&#127775</div>
+                    <div class="about-goal-title">Quality First</div>
+                    <div class="about-goal-description">
+                        Maintain the highest standards in food quality, using fresh, locally-sourced ingredients
+                        in every dish we prepare.
+                    </div>
+                </div>
+
+                <div class="about-goal-card">
+                    <div class="about-goal-icon">&#128522</div>
+                    <div class="about-goal-title">Customer Satisfaction</div>
+                    <div class="about-goal-description">
+                        Ensure every customer leaves with a smile, providing exceptional service and
+                        unforgettable dining experiences.
+                    </div>
+                </div>
+
+                <div class="about-goal-card">
+                    <div class="about-goal-icon">&#128640</div>
+                    <div class="about-goal-title">Innovation & Growth</div>
+                    <div class="about-goal-description">
+                        Continuously innovate our menu and expand our reach to serve more communities
+                        across Sri Lanka.
+                    </div>
+                </div>
+
+                <div class="about-goal-card">
+                    <div class="about-goal-icon">&#127793</div>
+                    <div class="about-goal-title">Sustainability</div>
+                    <div class="about-goal-description">
+                        Commit to sustainable practices, reducing waste, and supporting local farmers
+                        and suppliers in our community.
+                    </div>
+                </div>
+
+                <div class="about-goal-card">
+                    <div class="about-goal-icon">&#128188</div>
+                    <div class="about-goal-title">Team Excellence</div>
+                    <div class="about-goal-description">
+                        Build and nurture a skilled, passionate team that shares our vision and values,
+                        creating a positive work environment.
+                    </div>
+                </div>
+
+                <div class="about-goal-card">
+                    <div class="about-goal-icon">&#129309</div>
+                    <div class="about-goal-title">Community Impact</div>
+                    <div class="about-goal-description">
+                        Give back to our community through local partnerships, charity events, and
+                        supporting social causes.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="about-contact-section">
+            <div class="about-contact-intro">
+                <h2>&#128231 Get in Touch</h2>
+                <p>Have questions, feedback, or want to collaborate? We'd love to hear from you!</p>
+            </div>
+
+            <div class="about-success-message" id="successMessage">
+                <i class="fa-solid fa-square-check" style="color: green;"></i> Thank you for contacting us! We'll get back to you soon.
+            </div>
+
+            <form class="about-contact-form" id="contactForm">
+                <div class="about-form-group">
+                    <label class="about-form-label">
+                        Your Name
+                        <span class="about-required">*</span>
+                    </label>
+                    <input type="text" class="about-form-input" id="contactName" placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="about-form-group">
+                    <label class="about-form-label">
+                        Email Address
+                        <span class="about-required">*</span>
+                    </label>
+                    <input type="email" class="about-form-input" id="contactEmail" placeholder="your.email@example.com"
+                        required>
+                </div>
+
+                <div class="about-form-group">
+                    <label class="about-form-label">
+                        Message
+                        <span class="about-required">*</span>
+                    </label>
+                    <textarea class="about-form-textarea" id="contactMessage" placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <div class="about-form-actions">
+                    <button type="submit" class="about-btn-submit">Send Message</button>
+                    <button type="reset" class="about-btn-reset">Clear Form</button>
+                </div>
+            </form>
+
+            <div class="about-contact-info">
+                <div class="about-info-card">
+                    <div class="about-info-icon">&#128205</div>
+                    <div class="about-info-title">Visit Us</div>
+                    <div class="about-info-detail">
+                        123 Main Street<br>
+                        Negombo, Western Province<br>
+                        Sri Lanka
+                    </div>
+                </div>
+
+                <div class="about-info-card">
+                    <div class="about-info-icon">&#128222</div>
+                    <div class="about-info-title">Call Us</div>
+                    <div class="about-info-detail">
+                        +94 77 123 4567<br>
+                        +94 31 222 3456<br>
+                        Mon-Sun: 10:00 AM - 10:00 PM
+                    </div>
+                </div>
+
+                <div class="about-info-card">
+                    <div class="about-info-icon">&#128386</div>
+                    <div class="about-info-title">Email Us</div>
+                    <div class="about-info-detail">
+                        info@mosburgers.lk<br>
+                        orders@mosburgers.lk<br>
+                        support@mosburgers.lk
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="logo">
+            <h4>Contact</h4>
+            <p><strong>Address: </strong> 123 Main Street, Negombo, Western Province, Sri Lanka</p>
+            <p><strong>Phone: </strong> +94 77 123 4567 / +94 31 222 3456</p>
+            <p><strong>Hours: </strong> Mon-Sun: 10:00 AM - 10:00 PM</p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fa-brands fa-pinterest"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Infomation</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h4>Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My order</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>Form App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="appstore">
+                <img src="img/pay/play.jpg" alt="playstore">
+            </div>
+            <p>Secured Payment Gateway</p>
+            <img src="img/pay/pay.png" alt="payment gateways">
+        </div>
+
+        <div class="copywright">
+            <p>Copyright &copy; 2025 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
